@@ -213,7 +213,7 @@ const ASIE = [
     flagImg: "https://flagcdn.com/w40/sg.png",
     legende: "Singapour couleur et Noir et Blanc",
     themes: [
-      { id: "Singapour", nom: "Singapour", legende: "", code: "kZyYiV7Z6Vbx0vScGFRGlNlHQSqp5mjdkDhk", blog: false },
+      { id: "singapour", nom: "Singapour", legende: "", code: "kZyYiV7Z6Vbx0vScGFRGlNlHQSqp5mjdkDhk", blog: false },
     ],
     videos: []
   },

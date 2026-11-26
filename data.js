@@ -215,8 +215,9 @@ const ASIE = [
     themes: [
       { id: "Singapour", nom: "Singapour", legende: "", code: "kZyYiV7Z6Vbx0vScGFRGlNlHQSqp5mjdkDhk", blog: false },
     ],
-    videos: [
-      ]];
+    videos: []
+  },
+];
 
 // ── RÉCITS BLOG ───────────────────────────────────────────────────
 const RECITS = {

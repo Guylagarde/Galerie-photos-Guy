@@ -207,7 +207,7 @@ const ASIE = [
       { titre: "Vietnam en images", url: "https://youtu.be/pSs7iwehgkQ", ytId: "pSs7iwehgkQ" },
     ]
   },
-{
+  {
     id: "singapour",
     nom: "Singapour",
     flagImg: "https://flagcdn.com/w40/sg.png",
